@@ -350,12 +350,8 @@ if __name__ == "__main__":
         device_map="cuda",
         torch_dtype="auto",
         trust_remote_code=True,
-        token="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",
-        quantization_config=bnb_config,
-
     )
-    tokenizer = AutoTokenizer.from_pretrained(model_name_or_path,
-                                            token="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")
+    tokenizer = AutoTokenizer.from_pretrained(model_name_or_path)
 
     with open(r"ds/exp2.json", "rb") as f:
         ds = json.load(f)

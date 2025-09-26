@@ -547,10 +547,8 @@ if __name__ == "__main__":
         device_map="auto",
         torch_dtype="auto",
         trust_remote_code=True,
-        token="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",
     )
-    tokenizer_ll = AutoTokenizer.from_pretrained(ll_model_name,
-                                            token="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")
+    tokenizer_ll = AutoTokenizer.from_pretrained(ll_model_name)
 
 
     model_name_or_path = agent_name

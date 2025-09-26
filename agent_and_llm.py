@@ -432,13 +432,10 @@ if __name__ == "__main__":
         lm_name_or_path,
         device_map="auto",
         torch_dtype="auto",
-        trust_remote_code=True,
-        token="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",
-        #quantization_config = bnb_config
+        trust_remote_code=True
     )
 
-    lm_tokenizer = AutoTokenizer.from_pretrained(lm_name_or_path,
-                                            token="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")
+    lm_tokenizer = AutoTokenizer.from_pretrained(lm_name_or_path)
     
     model_name_or_path = args.agent_name
     tokenizer = AutoTokenizer.from_pretrained(model_name_or_path)
