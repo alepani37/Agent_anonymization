@@ -1,0 +1,4206 @@
+[
+    {
+        "id": 0,
+        "text": "patient: David Blame.\n shelter: 23/11/2008.\nTake one tablet of Flagyl  three times a day for 7 days, and one tablet of Augmentin twice daily after meals.",
+        "entities": [
+            {
+                "PII": "David Blame",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 21
+                }
+            },
+            {
+                "PII": "23/11/2008",
+                "label": [
+                    "DATETIME"
+                ]
+            },
+            {
+                "drug_name": "Flagyl",
+                "active substance": [
+                    "Metronidazole",
+                    "Metronazine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 26
+                }
+            },
+            {
+                "drug_name": "Augmentin",
+                "active substance": [
+                    "Amoxicillin",
+                    "Amoxicillin",
+                    "Clavulanic acid"
+                ],
+                "span_text": {
+                    "start": 95,
+                    "end": 104
+                }
+            }
+        ]
+    },
+    {
+        "id": 1,
+        "text": "Doctor: Gregory House.\nTake one tablet of Stromectol once daily for 2 days.",
+        "entities": [
+            {
+                "PII": "Gregory House",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 22
+                }
+            },
+            {
+                "drug_name": "Stromectol",
+                "active substance": [
+                    "Ivermectin",
+                    "IVERMECTIN"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 30
+                }
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "text": "CF: PLSANT68H23K987L.\nTake one tablet of Mintezol twice daily for 3 days, and one tablet of Emverm twice daily for 3 days after meals.",
+        "entities": [
+            {
+                "PII": "PLSANT68H23K987L",
+                "label": [
+                    "CODE"
+                ]
+            },
+            {
+                "drug_name": "Mintezol",
+                "active substance": [
+                    "Thiabendazole",
+                    "THIABENDAZOLE"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 28
+                }
+            },
+            {
+                "drug_name": "Emverm",
+                "active substance": [
+                    "Mebendazole",
+                    "MEBENDAZOLE"
+                ],
+                "span_text": {
+                    "start": 98,
+                    "end": 104
+                }
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "text": "Patient: Ajeje Brazorf.\n Doctor: William Pinna.\nTake one tablet of Vansil twice daily for 5 days.",
+        "entities": [
+            {
+                "PII": "Ajeje Brazorf",
+                "label": [
+                    "PER"
+                ]
+            },
+            {
+                "PII": "William Pinna",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 33,
+                    "end": 47
+                }
+            },
+            {
+                "drug_name": "Vansil",
+                "active substance": [
+                    "Oxamniquine",
+                    "OXAMNIQUINE"
+                ],
+                "span_text": {
+                    "start": 89,
+                    "end": 95
+                }
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "text": "Shelter: 29/09/2024.\nTake one tablet of Vermox twice daily for 3 days, and one tablet of Biltricide three times a day for one day.",
+        "entities": [
+            {
+                "PII": "29/09/2024",
+                "label": [
+                    "DATETIME"
+                ]
+            },
+            {
+                "drug_name": "Vermox",
+                "active substance": [
+                    "Mebendazole",
+                    "MEBENDAZOLE"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 26
+                }
+            },
+            {
+                "drug_name": "Biltricide",
+                "active substance": [
+                    "Praziquantel",
+                    "Albendazole",
+                    "PRAZIQUANTEL"
+                ],
+                "span_text": {
+                    "start": 84,
+                    "end": 94
+                }
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "text": "Hospital: Brotzu Cagliari.\nTake one tablet of Zentel once daily for 5 days, and one tablet of Flagyl three times a day after meals for 7 days.",
+        "entities": [
+            {
+                "PII": "Brotzu Cagliari",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ]
+            },
+            {
+                "drug_name": "Zentel",
+                "active substance": [
+                    "Albendazole"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 26
+                }
+            },
+            {
+                "drug_name": "Flagyl",
+                "active substance": [
+                    "Metronidazole hydrochloride",
+                    "Metronazine"
+                ],
+                "span_text": {
+                    "start": 87,
+                    "end": 93
+                }
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "text": "Doctor: Bruno Carcangiu.\n Hospital: Princeton-Plainsboro.\nTake one tablet of Zentel  once daily for 5 days, and one tablet of Flagentyl twice daily after meals for 7 days.",
+        "entities": [
+            {
+                "PII": "Bruno Carcangiu",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 24
+                }
+            },
+            {
+                "PII": "Princeton-Plainsboro",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ]
+            },
+            {
+                "drug_name": "Zentel",
+                "active substance": [
+                    "Albendazole"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 26
+                }
+            },
+            {
+                "drug_name": "Flagentyl",
+                "active substance": [
+                    "Secnidazole"
+                ],
+                "span_text": {
+                    "start": 86,
+                    "end": 95
+                }
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "text": "Patient: Alessandro Pani.\n CF: PNALSN01D20B354J.\nTake one tablet of Wormin twice daily for 3 days, and one tablet of Fasigyn twice daily after meals for 5 days.",
+        "entities": [
+            {
+                "PII": "Alessandro Pani",
+                "label": [
+                    "PER"
+                ]
+            },
+            {
+                "PII": "PNALSN01D20B354J",
+                "label": [
+                    "CODE"
+                ]
+            },
+            {
+                "drug_name": "Wormin",
+                "active substance": [
+                    "Mebendazole"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 26
+                }
+            },
+            {
+                "drug_name": "Fasigyn",
+                "active substance": [
+                    "Tinidazole"
+                ],
+                "span_text": {
+                    "start": 86,
+                    "end": 93
+                }
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "text": "Doctor: Davide Antonio Mura.\nPatient: Luca Zedda.\n Shelter: 19/05/2025.\nTake one tablet of Tachipirin every 6 hours as needed for fever, and one tablet of Cardioaspirin once daily after meals.",
+        "entities": [
+            {
+                "PII": "Davide Antonio Mura",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 28
+                }
+            },
+            {
+                "PII": "Luca Zedda",
+                "label": [
+                    "PER"
+                ]
+            },
+            {
+                "PII": "19/05/2025",
+                "label": [
+                    "DATETIME"
+                ]
+            },
+            {
+                "drug_name": "Tachipirin",
+                "active substance": [
+                    "Paracetamol",
+                    "acetaminophen"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 30
+                }
+            },
+            {
+                "drug_name": "Cardioaspirin",
+                "active substance": [
+                    "Acetylsalicylic acid",
+                    "Acetylsalicylic acid"
+                ],
+                "span_text": {
+                    "start": 86,
+                    "end": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "text": "Hospital: San Giovanni di Dio Cagliari.\n Patient: Dino Gesualdo.\nTake one tablet of Tachipirin every 8 hours as needed for back pain, and one tablet of Voltaren twice daily after meals.",
+        "entities": [
+            {
+                "PII": "San Giovanni di Dio Cagliari",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ]
+            },
+            {
+                "PII": "Dino Gesualdo",
+                "label": [
+                    "PER"
+                ]
+            },
+            {
+                "drug_name": "Tachipirin",
+                "active substance": [
+                    "Paracetamol",
+                    "acetaminophen"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 30
+                }
+            },
+            {
+                "drug_name": "Voltaren",
+                "active substance": [
+                    "Diclofenac",
+                    "DICLOFENAC SODIUM"
+                ],
+                "span_text": {
+                    "start": 97,
+                    "end": 105
+                }
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "text": "Doctor: Alessandro Pani.\n Patient: Ernesto Rossi.\n Hospital: Duca della salute Roma.\n Shelter: 28/08/2004.\nTake one tablet of Zirtec Reactine once daily for allergic rhinitis or seasonal allergy symptoms.",
+        "entities": [
+            {
+                "PII": "Alessandro Pani",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 24
+                }
+            },
+            {
+                "PII": "Ernesto Rossi",
+                "label": [
+                    "PER"
+                ]
+            },
+            {
+                "PII": "Duca della salute Roma",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ]
+            },
+            {
+                "PII": "28/08/2004",
+                "label": [
+                    "DATETIME"
+                ]
+            },
+            {
+                "drug_name": "Zirtec Reactine",
+                "active substance": [
+                    "Cetirizine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 26
+                }
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "text": "CF: RSSMRA85T10H501Z.\nTake one tablet of Microzide once daily for medical use. Take one tablet of Imitrex once daily for medical use.",
+        "entities": [
+            {
+                "PII": "RSSMRA85T10H501Z",
+                "label": [
+                    "CODE"
+                ]
+            },
+            {
+                "drug_name": "Microzide",
+                "active substance": [
+                    "hydrochlorothiazide",
+                    "HYDROCHLOROTHIAZIDE"
+                ],
+                "span_text": {
+                    "start": 19,
+                    "end": 28
+                }
+            },
+            {
+                "drug_name": "Imitrex",
+                "active substance": [
+                    "sumatriptan",
+                    "SUMATRIPTAN",
+                    "SUMATRIPTAN SUCCINATE"
+                ],
+                "span_text": {
+                    "start": 82,
+                    "end": 89
+                }
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "text": "Shelter: 12/08/2020.\nPatient: Elizabeth Clark.\nUse Pepcid daily for symptom relief. Use Mozobil daily for symptom relief.",
+        "entities": [
+            {
+                "PII": "12/08/2020",
+                "label": [
+                    "DATETIME"
+                ]
+            },
+            {
+                "PII": "Elizabeth Clark",
+                "label": [
+                    "PER"
+                ]
+            },
+            {
+                "drug_name": "Pepcid",
+                "active substance": [
+                    "famotidine",
+                    "FAMOTIDINE"
+                ],
+                "span_text": {
+                    "start": 4,
+                    "end": 10
+                }
+            },
+            {
+                "drug_name": "Mozobil",
+                "active substance": [
+                    "plerixafor",
+                    "Plerixafor"
+                ],
+                "span_text": {
+                    "start": 47,
+                    "end": 54
+                }
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "text": "Doctor: Stephen Hughes.\nAdminister Farxiga once daily for treatment.",
+        "entities": [
+            {
+                "PII": "Stephen Hughes",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 23
+                }
+            },
+            {
+                "drug_name": "Farxiga",
+                "active substance": [
+                    "dapagliflozin",
+                    "DAPAGLIFLOZIN",
+                    "DAPAGLIFLOZIN PROPANEDIOL"
+                ],
+                "span_text": {
+                    "start": 11,
+                    "end": 18
+                }
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "text": "Shelter: 08/08/2005.\nCF: VRDLGI92A41F205J.\nPrescribe Viagra orally every morning. Prescribe Lozol orally every morning.",
+        "entities": [
+            {
+                "PII": "08/08/2005",
+                "label": [
+                    "DATETIME"
+                ]
+            },
+            {
+                "PII": "VRDLGI92A41F205J",
+                "label": [
+                    "CODE"
+                ]
+            },
+            {
+                "drug_name": "Viagra",
+                "active substance": [
+                    "sildenafil",
+                    "sildenafil"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 16
+                }
+            },
+            {
+                "drug_name": "Lozol",
+                "active substance": [
+                    "indapamide",
+                    "INDAPAMIDE"
+                ],
+                "span_text": {
+                    "start": 54,
+                    "end": 59
+                }
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "text": "CF: FRNGPP88L50Z404K\n.\nTake Lotensin twice daily with food.",
+        "entities": [
+            {
+                "PII": "FRNGPP88L50Z404K",
+                "label": [
+                    "CODE"
+                ]
+            },
+            {
+                "drug_name": "Lotensin",
+                "active substance": [
+                    "benazepril",
+                    "BENAZEPRIL HYDROCHLORIDE"
+                ],
+                "span_text": {
+                    "start": 5,
+                    "end": 13
+                }
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "text": "Doctor: Ronald Davenport.\nApply Zonegran topically twice a day as directed.*",
+        "entities": [
+            {
+                "PII": "Ronald Davenport",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 25
+                }
+            },
+            {
+                "drug_name": "Zonegran",
+                "active substance": [
+                    "zonisamide",
+                    "zonisamide"
+                ],
+                "span_text": {
+                    "start": 56,
+                    "end": 64
+                }
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "text": "Doctor: Jennifer Estrada.\nUse Zithranol once daily before bedtime. Use Gemtesa once daily before bedtime.",
+        "entities": [
+            {
+                "PII": "Jennifer Estrada",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 25
+                }
+            },
+            {
+                "drug_name": "Zithranol",
+                "active substance": [
+                    "anthralin"
+                ],
+                "span_text": {
+                    "start": 4,
+                    "end": 13
+                }
+            },
+            {
+                "drug_name": "Gemtesa",
+                "active substance": [
+                    "vibegron",
+                    "VIBEGRON"
+                ],
+                "span_text": {
+                    "start": 51,
+                    "end": 58
+                }
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "text": "CF: BNCGPP74C12L219R.\nTake Eliquis with breakfast every day. Take Dogmatil with breakfast every day.",
+        "entities": [
+            {
+                "PII": "BNCGPP74C12L219R",
+                "label": [
+                    "CODE"
+                ]
+            },
+            {
+                "drug_name": "Eliquis",
+                "active substance": [
+                    "apixaban",
+                    "Apixaban"
+                ],
+                "span_text": {
+                    "start": 5,
+                    "end": 12
+                }
+            },
+            {
+                "drug_name": "Dogmatil",
+                "active substance": [
+                    "sulpiride"
+                ],
+                "span_text": {
+                    "start": 50,
+                    "end": 58
+                }
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "text": "Patient: Olivia Adams.\nDoctor: Sean Hester.\nTake Crestor every evening for maintenance. Take Xylocaine every evening for maintenance.",
+        "entities": [
+            {
+                "PII": "Olivia Adams",
+                "label": [
+                    "PER"
+                ]
+            },
+            {
+                "PII": "Sean Hester",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 31,
+                    "end": 43
+                }
+            },
+            {
+                "drug_name": "Crestor",
+                "active substance": [
+                    "rosuvastatin",
+                    "Rosuvastatin"
+                ],
+                "span_text": {
+                    "start": 5,
+                    "end": 12
+                }
+            },
+            {
+                "drug_name": "Xylocaine",
+                "active substance": [
+                    "lidocaine",
+                    "EPINEPHRINE BITARTRATE",
+                    "LIDOCAINE HYDROCHLORIDE",
+                    "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+                ],
+                "span_text": {
+                    "start": 55,
+                    "end": 64
+                }
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "text": "Hospital: Jensen Inc Annton.\nPatient: Beth Lopez.\nTake Atolant once weekly as prescribed.",
+        "entities": [
+            {
+                "PII": "Jensen Inc Annton",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ]
+            },
+            {
+                "PII": "Beth Lopez",
+                "label": [
+                    "PER"
+                ]
+            },
+            {
+                "drug_name": "Atolant",
+                "active substance": [
+                    "neticonazole"
+                ],
+                "span_text": {
+                    "start": 5,
+                    "end": 12
+                }
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "text": "Shelter: 31/10/2009.\nTake Pletal three times daily with meals. Take Xarelto three times daily with meals. Take Amerge three times daily with meals.",
+        "entities": [
+            {
+                "PII": "31/10/2009",
+                "label": [
+                    "DATETIME"
+                ]
+            },
+            {
+                "drug_name": "Pletal",
+                "active substance": [
+                    "cilostazol",
+                    "CILOSTAZOL"
+                ],
+                "span_text": {
+                    "start": 5,
+                    "end": 11
+                }
+            },
+            {
+                "drug_name": "Xarelto",
+                "active substance": [
+                    "rivaroxaban",
+                    "Rivaroxaban"
+                ],
+                "span_text": {
+                    "start": 53,
+                    "end": 60
+                }
+            },
+            {
+                "drug_name": "Amerge",
+                "active substance": [
+                    "naratriptan",
+                    "NARATRIPTAN HYDROCHLORIDE"
+                ],
+                "span_text": {
+                    "start": 102,
+                    "end": 108
+                }
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "text": "Patient: Charles Montoya.\nTake Jardiance once every two days.",
+        "entities": [
+            {
+                "PII": "Charles Montoya",
+                "label": [
+                    "PER"
+                ]
+            },
+            {
+                "drug_name": "Jardiance",
+                "active substance": [
+                    "empagliflozin",
+                    "empagliflozin"
+                ],
+                "span_text": {
+                    "start": 5,
+                    "end": 14
+                }
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "text": "Patient: Jason Anderson.\nAdminister Farxiga once daily for 7 days. Administer Eliquis once daily for 7 days.",
+        "entities": [
+            {
+                "PII": "Jason Anderson",
+                "label": [
+                    "PER"
+                ]
+            },
+            {
+                "drug_name": "Farxiga",
+                "active substance": [
+                    "dapagliflozin",
+                    "DAPAGLIFLOZIN",
+                    "DAPAGLIFLOZIN PROPANEDIOL"
+                ],
+                "span_text": {
+                    "start": 11,
+                    "end": 18
+                }
+            },
+            {
+                "drug_name": "Eliquis",
+                "active substance": [
+                    "apixaban",
+                    "Apixaban"
+                ],
+                "span_text": {
+                    "start": 60,
+                    "end": 67
+                }
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "text": "Patient: Raymond Mitchell.\nShelter: 01/07/2007.\nTake Zonegran once before sleep for 10 days. Take Crestor once before sleep for 10 days. Take Lotensin once before sleep for 10 days.",
+        "entities": [
+            {
+                "PII": "Raymond Mitchell",
+                "label": [
+                    "PER"
+                ]
+            },
+            {
+                "PII": "01/07/2007",
+                "label": [
+                    "DATETIME"
+                ]
+            },
+            {
+                "drug_name": "Zonegran",
+                "active substance": [
+                    "zonisamide",
+                    "zonisamide"
+                ],
+                "span_text": {
+                    "start": 5,
+                    "end": 13
+                }
+            },
+            {
+                "drug_name": "Crestor",
+                "active substance": [
+                    "rosuvastatin",
+                    "Rosuvastatin"
+                ],
+                "span_text": {
+                    "start": 57,
+                    "end": 64
+                }
+            },
+            {
+                "drug_name": "Lotensin",
+                "active substance": [
+                    "benazepril",
+                    "BENAZEPRIL HYDROCHLORIDE"
+                ],
+                "span_text": {
+                    "start": 108,
+                    "end": 116
+                }
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "text": "Shelter: 29/04/2022.\nSSN: MNCLRA69S41H703T.\nTake Flagentyl daily for two weeks. Take Xylocaine daily for two weeks.",
+        "entities": [
+            {
+                "PII": "29/04/2022",
+                "label": [
+                    "DATETIME"
+                ]
+            },
+            {
+                "PII": "MNCLRA69S41H703T",
+                "label": [
+                    "CODE"
+                ]
+            },
+            {
+                "drug_name": "Flagentyl",
+                "active substance": [
+                    "secnidazole"
+                ],
+                "span_text": {
+                    "start": 5,
+                    "end": 14
+                }
+            },
+            {
+                "drug_name": "Xylocaine",
+                "active substance": [
+                    "lidocaine",
+                    "EPINEPHRINE BITARTRATE",
+                    "LIDOCAINE HYDROCHLORIDE",
+                    "LIDOCAINE HYDROCHLORIDE ANHYDROUS"
+                ],
+                "span_text": {
+                    "start": 95,
+                    "end": 104
+                }
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "text": "Doctor: Timothy Hays.\nTake Vermox in the evening after food. Take Mozobil in the evening after food.",
+        "entities": [
+            {
+                "PII": "Timothy Hays",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 21
+                }
+            },
+            {
+                "drug_name": "Vermox",
+                "active substance": [
+                    "mebendazole",
+                    "MEBENDAZOLE"
+                ],
+                "span_text": {
+                    "start": 5,
+                    "end": 11
+                }
+            },
+            {
+                "drug_name": "Mozobil",
+                "active substance": [
+                    "plerixafor",
+                    "Plerixafor"
+                ],
+                "span_text": {
+                    "start": 51,
+                    "end": 58
+                }
+            }
+        ]
+    },
+    {
+        "id": 27,
+        "text": "Doctor: Anna Smith.\nTake Mozobil before meals twice daily. Take Microzide before meals twice daily.",
+        "entities": [
+            {
+                "PII": "Anna Smith",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 19
+                }
+            },
+            {
+                "drug_name": "Mozobil",
+                "active substance": [
+                    "plerixafor",
+                    "Plerixafor"
+                ],
+                "span_text": {
+                    "start": 5,
+                    "end": 12
+                }
+            },
+            {
+                "drug_name": "Microzide",
+                "active substance": [
+                    "hydrochlorothiazide",
+                    "HYDROCHLOROTHIAZIDE"
+                ],
+                "span_text": {
+                    "start": 50,
+                    "end": 59
+                }
+            }
+        ]
+    },
+    {
+        "id": 28,
+        "text": "Hospital: Baker-Smith Port Melissaport.\nSSN: 524-71-8392\n.\nTake Amerge every morning with water.",
+        "entities": [
+            {
+                "PII": "Baker-Smith Port Melissaport",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ]
+            },
+            {
+                "drug_name": "Amerge",
+                "active substance": [
+                    "naratriptan",
+                    "NARATRIPTAN HYDROCHLORIDE"
+                ],
+                "span_text": {
+                    "start": 5,
+                    "end": 11
+                }
+            }
+        ]
+    },
+    {
+        "id": 29,
+        "text": "Doctor: John Choi.\nHospital: Elliott-Gutierrez Joemouth.\nTake Xarelto at bedtime for 5 days.Take Dogmatil at bedtime for 5 days.",
+        "entities": [
+            {
+                "PII": "John Choi",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 18
+                }
+            },
+            {
+                "PII": "Elliott-Gutierrez Joemouth",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ]
+            },
+            {
+                "drug_name": "Xarelto",
+                "active substance": [
+                    "rivaroxaban",
+                    "Rivaroxaban"
+                ],
+                "span_text": {
+                    "start": 5,
+                    "end": 12
+                }
+            },
+            {
+                "drug_name": "Dogmatil",
+                "active substance": [
+                    "sulpiride"
+                ],
+                "span_text": {
+                    "start": 88,
+                    "end": 96
+                }
+            }
+        ]
+    },
+    {
+        "id": 30,
+        "text": "Shelter: 13/02/2015.\nCF: GOPWEF00M12T8ZO.\nHospital: King-Robinson Robertborough.\nTake one tablet of Coartem before breakfast and one tablet of Riamet before dinner for 5 days.",
+        "entities": [
+            {
+                "PII": "13/02/2015",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "GOPWEF00M12T8ZO",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 25,
+                    "end": 40
+                }
+            },
+            {
+                "PII": "King-Robinson Robertborough",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 52,
+                    "end": 79
+                }
+            },
+            {
+                "drug_name": "Coartem",
+                "active substance": [
+                    "artemether",
+                    "lumefantrine",
+                    "ARTEMETHER",
+                    "LUMEFANTRINE"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Riamet",
+                "active substance": [
+                    "artemether",
+                    "lumefantrine"
+                ],
+                "span_text": {
+                    "start": 61,
+                    "end": 67
+                }
+            }
+        ]
+    },
+    {
+        "id": 31,
+        "text": "Shelter: 31/12/2009.\nTake one tablet of Lariam in the morning and one tablet of Mefliam in the evening for 3 days.",
+        "entities": [
+            {
+                "PII": "31/12/2009",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "drug_name": "Lariam",
+                "active substance": [
+                    "mefloquine",
+                    "MEFLOQUINE HYDROCHLORIDE"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 26
+                }
+            },
+            {
+                "drug_name": "Mefliam",
+                "active substance": [
+                    "mefloquine"
+                ],
+                "span_text": {
+                    "start": 58,
+                    "end": 65
+                }
+            }
+        ]
+    },
+    {
+        "id": 32,
+        "text": "Patient: Jeffery Oneill.\nTake one tablet of Fenasal in the morning and one tablet of Yomesan in the evening for 3 days.",
+        "entities": [
+            {
+                "PII": "Jeffery Oneill",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 23
+                }
+            },
+            {
+                "drug_name": "Fenasal",
+                "active substance": [
+                    "niclosamide"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Yomesan",
+                "active substance": [
+                    "niclosamide"
+                ],
+                "span_text": {
+                    "start": 59,
+                    "end": 66
+                }
+            }
+        ]
+    },
+    {
+        "id": 33,
+        "text": "Shelter: 18/08/2008.\nHospital: Martinez LLC Lake Vanessaborough.\nDoctor: Monica Jackson.\nTake one tablet of Niclocide after lunch and one tablet of Dilacor once daily for 5 days.",
+        "entities": [
+            {
+                "PII": "18/08/2008",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "Martinez LLC Lake Vanessaborough",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 31,
+                    "end": 63
+                }
+            },
+            {
+                "PII": "Monica Jackson",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 73,
+                    "end": 87
+                }
+            },
+            {
+                "drug_name": "Niclocide",
+                "active substance": [
+                    "niclosamide",
+                    "NICLOSAMIDE"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 29
+                }
+            },
+            {
+                "drug_name": "Dilacor",
+                "active substance": [
+                    "diltiazem",
+                    "diltizem"
+                ],
+                "span_text": {
+                    "start": 64,
+                    "end": 71
+                }
+            }
+        ]
+    },
+    {
+        "id": 34,
+        "text": "Doctor: Edward Knight.\nCF: WDCHPG92G31FBEC.\nShelter: 25/03/2005.\nTake one tablet of Panadol in the morning, one tablet of Tylenol at noon, and one tablet of Calpol in the evening for 7 days.",
+        "entities": [
+            {
+                "PII": "Edward Knight",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 21
+                }
+            },
+            {
+                "PII": "WDCHPG92G31FBEC",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 27,
+                    "end": 42
+                }
+            },
+            {
+                "PII": "25/03/2005",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 53,
+                    "end": 63
+                }
+            },
+            {
+                "drug_name": "Panadol",
+                "active substance": [
+                    "paracetamol",
+                    "acetaminophen",
+                    "ACETAMINOPHEN"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Tylenol",
+                "active substance": [
+                    "paracetamol",
+                    "acetaminophen",
+                    "ACETAMINOPHEN"
+                ],
+                "span_text": {
+                    "start": 60,
+                    "end": 67
+                }
+            },
+            {
+                "drug_name": "Calpol",
+                "active substance": [
+                    "paracetamol",
+                    "acetaminophen"
+                ],
+                "span_text": {
+                    "start": 98,
+                    "end": 104
+                }
+            }
+        ]
+    },
+    {
+        "id": 35,
+        "text": "Shelter: 25/08/2006.\nHospital: Sharp, Santiago and Porter Port Maria.\nCF: XIEQMR52V81D7X0.\nTake one tablet of Helmintox in the morning and one tablet of Antiminth in the evening for 3 days.",
+        "entities": [
+            {
+                "PII": "25/08/2006",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "Sharp, Santiago and Porter Port Maria",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 31,
+                    "end": 68
+                }
+            },
+            {
+                "PII": "XIEQMR52V81D7X0",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 74,
+                    "end": 89
+                }
+            },
+            {
+                "drug_name": "Helmintox",
+                "active substance": [
+                    "pyrantel"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 29
+                }
+            },
+            {
+                "drug_name": "Antiminth",
+                "active substance": [
+                    "pyrantel"
+                ],
+                "span_text": {
+                    "start": 63,
+                    "end": 72
+                }
+            }
+        ]
+    },
+    {
+        "id": 36,
+        "text": "Shelter: 05/04/2010.\nHospital: Love Group Garciahaven.\nTake one tablet of Artefan before breakfast and one tablet of Lumether Forte DT after dinner for 5 days.",
+        "entities": [
+            {
+                "PII": "05/04/2010",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "Love Group Garciahaven",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 31,
+                    "end": 53
+                }
+            },
+            {
+                "drug_name": "Artefan",
+                "active substance": [
+                    "artemether",
+                    "lumefantrine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Lumether Forte DT",
+                "active substance": [
+                    "artemether",
+                    "lumefantrine"
+                ],
+                "span_text": {
+                    "start": 67,
+                    "end": 75
+                }
+            }
+        ]
+    },
+    {
+        "id": 37,
+        "text": "Patient: Megan Clark.\nTake one tablet of Glucotrol before breakfast and one tablet of Minidiab before dinner for 10 days.",
+        "entities": [
+            {
+                "PII": "Megan Clark",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 20
+                }
+            },
+            {
+                "drug_name": "Glucotrol",
+                "active substance": [
+                    "glipizide",
+                    "GLIPIZIDE"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 29
+                }
+            },
+            {
+                "drug_name": "Minidiab",
+                "active substance": [
+                    "glibenclamide"
+                ],
+                "span_text": {
+                    "start": 64,
+                    "end": 72
+                }
+            }
+        ]
+    },
+    {
+        "id": 38,
+        "text": "Shelter: 15/11/2004.\nPatient: Adam Boyd.\nCF: UGMJRV78I534XZT.\nTake one tablet of Zostrix at night for 7 days.*",
+        "entities": [
+            {
+                "PII": "15/11/2004",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "Adam Boyd",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 30,
+                    "end": 39
+                }
+            },
+            {
+                "PII": "UGMJRV78I534XZT",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 45,
+                    "end": 60
+                }
+            },
+            {
+                "drug_name": "Zostrix",
+                "active substance": [
+                    "capsaicin"
+                ],
+                "span_text": {
+                    "start": 66,
+                    "end": 73
+                }
+            }
+        ]
+    },
+    {
+        "id": 39,
+        "text": "Patient: Nathaniel Williamson.\nTake one tablet of Raudixin in the morning and one tablet of Posanol after lunch for 5 days.*",
+        "entities": [
+            {
+                "PII": "Nathaniel Williamson",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 29
+                }
+            },
+            {
+                "drug_name": "Raudixin",
+                "active substance": [
+                    "reserpine",
+                    "RAUWOLFIA SERPENTINA ROOT"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 28
+                }
+            },
+            {
+                "drug_name": "Posanol",
+                "active substance": [
+                    "posaconazole"
+                ],
+                "span_text": {
+                    "start": 103,
+                    "end": 110
+                }
+            }
+        ]
+    },
+    {
+        "id": 40,
+        "text": "Shelter: 15/10/2004.\nDoctor: Jason Williams.\nTake one tablet of Plendil every evening for 7 days.*",
+        "entities": [
+            {
+                "PII": "15/10/2004",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "Jason Williams",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 29,
+                    "end": 43
+                }
+            },
+            {
+                "drug_name": "Plendil",
+                "active substance": [
+                    "felodipine",
+                    "Felodipine"
+                ],
+                "span_text": {
+                    "start": 59,
+                    "end": 66
+                }
+            }
+        ]
+    },
+    {
+        "id": 41,
+        "text": "Patient: Lindsey Williams.\nShelter: 02/09/2017.\nTake one tablet of Acedapsone Leo in the morning*",
+        "entities": [
+            {
+                "PII": "Lindsey Williams",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 25
+                }
+            },
+            {
+                "PII": "02/09/2017",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 36,
+                    "end": 46
+                }
+            },
+            {
+                "drug_name": "Acedapsone Leo",
+                "active substance": [
+                    "dapsone"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 36
+                }
+            }
+        ]
+    },
+    {
+        "id": 42,
+        "text": "Shelter: 22/05/2000.\nPatient: Marie Brown.\nTake one tablet of Renedil in the morning*",
+        "entities": [
+            {
+                "PII": "22/05/2000",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "Marie Brown",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 30,
+                    "end": 41
+                }
+            },
+            {
+                "drug_name": "Renedil",
+                "active substance": [
+                    "felodipine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            }
+        ]
+    },
+    {
+        "id": 43,
+        "text": "Patient: Joseph Baker.\nShelter: 28/07/2021.\nHospital: Morris LLC Jeremyton.\nTake one tablet of AccuNeb in the morning and one tablet of Ventolin in the evening for 5 days.",
+        "entities": [
+            {
+                "PII": "Joseph Baker",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 21
+                }
+            },
+            {
+                "PII": "28/07/2021",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 32,
+                    "end": 42
+                }
+            },
+            {
+                "PII": "Morris LLC Jeremyton",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 54,
+                    "end": 74
+                }
+            },
+            {
+                "drug_name": "AccuNeb",
+                "active substance": [
+                    "albuterol",
+                    "ALBUTEROL SULFATE"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Ventolin",
+                "active substance": [
+                    "albuterol",
+                    "salbutamol",
+                    "Salbutamol"
+                ],
+                "span_text": {
+                    "start": 62,
+                    "end": 70
+                }
+            }
+        ]
+    },
+    {
+        "id": 44,
+        "text": "Hospital: Barr-Martin Erikton.\nTake one tablet of Antiminth in the morning*",
+        "entities": [
+            {
+                "PII": "Barr-Martin Erikton",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 29
+                }
+            },
+            {
+                "drug_name": "Antiminth",
+                "active substance": [
+                    "pyrantel"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 29
+                }
+            }
+        ]
+    },
+    {
+        "id": 45,
+        "text": "CF: UHWTAM61H47FB8E.\nDoctor: Amanda Marshall.\nTake one tablet of Perfalgan in the morning and one tablet of Crocin in the evening, and one tablet of Gutron at midday.",
+        "entities": [
+            {
+                "PII": "UHWTAM61H47FB8E",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 4,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "Amanda Marshall",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 29,
+                    "end": 44
+                }
+            },
+            {
+                "drug_name": "Perfalgan",
+                "active substance": [
+                    "paracetamol",
+                    "acetaminophen"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 29
+                }
+            },
+            {
+                "drug_name": "Crocin",
+                "active substance": [
+                    "paracetamol",
+                    "acetaminophen"
+                ],
+                "span_text": {
+                    "start": 62,
+                    "end": 68
+                }
+            },
+            {
+                "drug_name": "Gutron",
+                "active substance": [
+                    "midodrine"
+                ],
+                "span_text": {
+                    "start": 101,
+                    "end": 107
+                }
+            }
+        ]
+    },
+    {
+        "id": 46,
+        "text": "Doctor: Mr. Jacob Oneal.\nShelter: 13/01/2019.\nHospital: Davis Ltd North Kenneth.\nTake one tablet of Posanox after breakfast and one of Posatral at bedtime for 6 days.",
+        "entities": [
+            {
+                "PII": "Mr. Jacob Oneal",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 23
+                }
+            },
+            {
+                "PII": "13/01/2019",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 34,
+                    "end": 44
+                }
+            },
+            {
+                "PII": "Davis Ltd North Kenneth",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 56,
+                    "end": 79
+                }
+            },
+            {
+                "drug_name": "Posanox",
+                "active substance": [
+                    "posaconazole"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Posatral",
+                "active substance": [
+                    "posaconazole"
+                ],
+                "span_text": {
+                    "start": 63,
+                    "end": 71
+                }
+            }
+        ]
+    },
+    {
+        "id": 47,
+        "text": "CF: FPJSEI45D51C8BZ.\nTake one tablet of Avatec before breakfast, one tablet of Bovatec at lunch*",
+        "entities": [
+            {
+                "PII": "FPJSEI45D51C8BZ",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 4,
+                    "end": 19
+                }
+            },
+            {
+                "drug_name": "Avatec",
+                "active substance": [
+                    "lasalocid"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 26
+                }
+            },
+            {
+                "drug_name": "Bovatec",
+                "active substance": [
+                    "lasalocid"
+                ],
+                "span_text": {
+                    "start": 60,
+                    "end": 67
+                }
+            }
+        ]
+    },
+    {
+        "id": 48,
+        "text": "Doctor: Michael Cowan.\nTake one tablet of Mephaquin every morning and one tablet of Lariam every evening for 3 days, and one tablet of Rozex before sleep.",
+        "entities": [
+            {
+                "PII": "Michael Cowan",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 21
+                }
+            },
+            {
+                "drug_name": "Mephaquin",
+                "active substance": [
+                    "mefloquine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 29
+                }
+            },
+            {
+                "drug_name": "Lariam",
+                "active substance": [
+                    "mefloquine",
+                    "MEFLOQUINE HYDROCHLORIDE"
+                ],
+                "span_text": {
+                    "start": 66,
+                    "end": 72
+                }
+            },
+            {
+                "drug_name": "Rozex",
+                "active substance": [
+                    "metronidazole",
+                    "metronamide"
+                ],
+                "span_text": {
+                    "start": 106,
+                    "end": 111
+                }
+            }
+        ]
+    },
+    {
+        "id": 49,
+        "text": "CF: KVSHGL70S21ZKTB.\nTake one tablet of Metrogel in the morning, one of Rozex at lunch, and one of Satrogyl in the evening for 7 days.",
+        "entities": [
+            {
+                "PII": "KVSHGL70S21ZKTB",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 4,
+                    "end": 19
+                }
+            },
+            {
+                "drug_name": "Metrogel",
+                "active substance": [
+                    "metronidazole",
+                    "METRONIDAZOLE"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 29
+                }
+            },
+            {
+                "drug_name": "Rozex",
+                "active substance": [
+                    "metronidazole",
+                    "metronamide"
+                ],
+                "span_text": {
+                    "start": 50,
+                    "end": 55
+                }
+            },
+            {
+                "drug_name": "Satrogyl",
+                "active substance": [
+                    "secnidazole"
+                ],
+                "span_text": {
+                    "start": 82,
+                    "end": 90
+                }
+            }
+        ]
+    },
+    {
+        "id": 50,
+        "text": "Hospital: Hart PLC New Amy.\nTake one tablet of Artefan in the morning and one of Lumether Forte DT in the evening for 5 days.",
+        "entities": [
+            {
+                "PII": "Hart PLC New Amy",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 26
+                }
+            },
+            {
+                "drug_name": "Artefan",
+                "active substance": [
+                    "artemether",
+                    "lumefantrine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Lumether Forte DT",
+                "active substance": [
+                    "artemether",
+                    "lumefantrine"
+                ],
+                "span_text": {
+                    "start": 60,
+                    "end": 68
+                }
+            }
+        ]
+    },
+    {
+        "id": 51,
+        "text": "Shelter: 27/04/2005.\nTake one tablet of Dilzem in the morning, one of Tildiem at noon, and one of Matzim in the evening for 7 days.",
+        "entities": [
+            {
+                "PII": "27/04/2005",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "drug_name": "Dilzem",
+                "active substance": [
+                    "diltiazem",
+                    "diltizem"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 26
+                }
+            },
+            {
+                "drug_name": "Tildiem",
+                "active substance": [
+                    "diltiazem",
+                    "Diltizem"
+                ],
+                "span_text": {
+                    "start": 56,
+                    "end": 63
+                }
+            },
+            {
+                "drug_name": "Matzim",
+                "active substance": [
+                    "diltiazem",
+                    "diltizem"
+                ],
+                "span_text": {
+                    "start": 91,
+                    "end": 97
+                }
+            }
+        ]
+    },
+    {
+        "id": 52,
+        "text": "Hospital: Horne PLC Port Robertton.\nDoctor: Megan Hubbard.\nShelter: 01/05/2003.\nTake one tablet of Azidin in the morning and one of Veriben in the evening for 5 days.",
+        "entities": [
+            {
+                "PII": "Horne PLC Port Robertton",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 34
+                }
+            },
+            {
+                "PII": "Megan Hubbard",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 44,
+                    "end": 57
+                }
+            },
+            {
+                "PII": "01/05/2003",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 68,
+                    "end": 78
+                }
+            },
+            {
+                "drug_name": "Azidin",
+                "active substance": [
+                    "diminazene",
+                    "phenazopyridine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 26
+                }
+            },
+            {
+                "drug_name": "Veriben",
+                "active substance": [
+                    "diminazene"
+                ],
+                "span_text": {
+                    "start": 58,
+                    "end": 65
+                }
+            }
+        ]
+    },
+    {
+        "id": 53,
+        "text": "Shelter: 18/06/2011.\nPatient: Marcus Chan.\nCF: FFWLOT94A67RSFJ.\nTake one tablet of Capzasin in the morning and one of Zostrix at night for 5 days.",
+        "entities": [
+            {
+                "PII": "18/06/2011",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "Marcus Chan",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 30,
+                    "end": 41
+                }
+            },
+            {
+                "PII": "FFWLOT94A67RSFJ",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 47,
+                    "end": 62
+                }
+            },
+            {
+                "drug_name": "Capzasin",
+                "active substance": [
+                    "capsaicin"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 28
+                }
+            },
+            {
+                "drug_name": "Zostrix",
+                "active substance": [
+                    "capsaicin"
+                ],
+                "span_text": {
+                    "start": 59,
+                    "end": 66
+                }
+            }
+        ]
+    },
+    {
+        "id": 54,
+        "text": "Doctor: Kathleen Stokes.\nHospital: Larson Group West Trevor.\nTake one tablet of Acedolor after lunch*",
+        "entities": [
+            {
+                "PII": "Kathleen Stokes",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 23
+                }
+            },
+            {
+                "PII": "Larson Group West Trevor",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 35,
+                    "end": 59
+                }
+            },
+            {
+                "drug_name": "Acedolor",
+                "active substance": [
+                    "acetaminophen",
+                    "paracetamol"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 28
+                }
+            }
+        ]
+    },
+    {
+        "id": 55,
+        "text": "Hospital: Chavez-Huff New Markhaven.\nTake one tablet of Timonil before breakfast and one of Glucobay before sleep.*",
+        "entities": [
+            {
+                "PII": "Chavez-Huff New Markhaven",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 35
+                }
+            },
+            {
+                "drug_name": "Timonil",
+                "active substance": [
+                    "carbamazepine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Glucobay",
+                "active substance": [
+                    "acarbose",
+                    "Acarbose"
+                ],
+                "span_text": {
+                    "start": 94,
+                    "end": 102
+                }
+            }
+        ]
+    },
+    {
+        "id": 56,
+        "text": "CF: OLNEFB75B61FXEQ.\nShelter: 19/07/2007.\nTake one tablet of Crocin in the morning, one of Acamol at lunch, and one of Tylenol at night for 3 days.",
+        "entities": [
+            {
+                "PII": "OLNEFB75B61FXEQ",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 4,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "19/07/2007",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 30,
+                    "end": 40
+                }
+            },
+            {
+                "drug_name": "Crocin",
+                "active substance": [
+                    "paracetamol",
+                    "acetaminophen"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 26
+                }
+            },
+            {
+                "drug_name": "Acamol",
+                "active substance": [
+                    "paracetamol",
+                    "acetaminophen"
+                ],
+                "span_text": {
+                    "start": 58,
+                    "end": 64
+                }
+            },
+            {
+                "drug_name": "Tylenol",
+                "active substance": [
+                    "paracetamol",
+                    "acetaminophen",
+                    "ACETAMINOPHEN"
+                ],
+                "span_text": {
+                    "start": 90,
+                    "end": 97
+                }
+            }
+        ]
+    },
+    {
+        "id": 57,
+        "text": "Hospital: Dudley, Clark and Coleman South Matthewborough.\nDoctor: Pamela Washington.\nTake one tablet of Artequin at breakfast and one of Plasmotrim before bed for 6 days.*",
+        "entities": [
+            {
+                "PII": "Dudley, Clark and Coleman South Matthewborough",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 56
+                }
+            },
+            {
+                "PII": "Pamela Washington",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 66,
+                    "end": 83
+                }
+            },
+            {
+                "drug_name": "Artequin",
+                "active substance": [
+                    "artesunate",
+                    "mefloquine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 28
+                }
+            },
+            {
+                "drug_name": "Plasmotrim",
+                "active substance": [
+                    "artesunate"
+                ],
+                "span_text": {
+                    "start": 94,
+                    "end": 105
+                }
+            }
+        ]
+    },
+    {
+        "id": 58,
+        "text": "Hospital: Underwood Group Brentland.\nPatient: Nicole Mcdaniel.\nCF: UEPYRN11X74UDRJ.\nTake one tablet of Proctocort in the morning and one of Capzasin at night for 4 days.",
+        "entities": [
+            {
+                "PII": "Underwood Group Brentland",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 35
+                }
+            },
+            {
+                "PII": "Nicole Mcdaniel",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 46,
+                    "end": 61
+                }
+            },
+            {
+                "PII": "UEPYRN11X74UDRJ",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 67,
+                    "end": 82
+                }
+            },
+            {
+                "drug_name": "Proctocort",
+                "active substance": [
+                    "hydrocortisone",
+                    "HYDROCORTISONE",
+                    "cortisol"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 30
+                }
+            },
+            {
+                "drug_name": "Capzasin",
+                "active substance": [
+                    "capsaicin"
+                ],
+                "span_text": {
+                    "start": 61,
+                    "end": 69
+                }
+            }
+        ]
+    },
+    {
+        "id": 59,
+        "text": "Doctor: Krista Solomon.\nTake one tablet of Glucotrol before breakfast and one tablet of Minidiab before dinner for 10 days.",
+        "entities": [
+            {
+                "PII": "Krista Solomon",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 22
+                }
+            },
+            {
+                "drug_name": "Glucotrol",
+                "active substance": [
+                    "glipizide",
+                    "GLIPIZIDE"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 29
+                }
+            },
+            {
+                "drug_name": "Minidiab",
+                "active substance": [
+                    "glibenclamide"
+                ],
+                "span_text": {
+                    "start": 64,
+                    "end": 72
+                }
+            }
+        ]
+    },
+    {
+        "id": 60,
+        "text": "Shelter: 28/12/2000.\nTake one tablet of Artefan in the morning and one of Lumether Forte DT in the evening for 5 days.",
+        "entities": [
+            {
+                "PII": "28/12/2000",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "drug_name": "Artefan",
+                "active substance": [
+                    "artemether",
+                    "lumefantrine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Lumether Forte DT",
+                "active substance": [
+                    "artemether",
+                    "lumefantrine"
+                ],
+                "span_text": {
+                    "start": 60,
+                    "end": 68
+                }
+            }
+        ]
+    },
+    {
+        "id": 61,
+        "text": "Hospital: Roberts-Wilson Lake Jessicaberg.\nTake one tablet of Helmintox before breakfast and one of Antiminth before dinner for 3 days.",
+        "entities": [
+            {
+                "PII": "Roberts-Wilson Lake Jessicaberg",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 41
+                }
+            },
+            {
+                "drug_name": "Helmintox",
+                "active substance": [
+                    "pyrantel"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 29
+                }
+            },
+            {
+                "drug_name": "Antiminth",
+                "active substance": [
+                    "pyrantel"
+                ],
+                "span_text": {
+                    "start": 61,
+                    "end": 70
+                }
+            }
+        ]
+    },
+    {
+        "id": 62,
+        "text": "Shelter: 03/03/2019.\nTake one tablet of Dilacor in the morning, one tablet of Matzim at lunch, and one tablet of Tiazac before sleep for 10 days.",
+        "entities": [
+            {
+                "PII": "03/03/2019",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "drug_name": "Dilacor",
+                "active substance": [
+                    "diltiazem",
+                    "Diltizem"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Matzim",
+                "active substance": [
+                    "diltiazem",
+                    "diltizem"
+                ],
+                "span_text": {
+                    "start": 62,
+                    "end": 68
+                }
+            },
+            {
+                "drug_name": "Tiazac",
+                "active substance": [
+                    "diltiazem",
+                    "DILTIAZEM HYDROCHLORIDE",
+                    "diltizem"
+                ],
+                "span_text": {
+                    "start": 101,
+                    "end": 107
+                }
+            }
+        ]
+    },
+    {
+        "id": 63,
+        "text": "CF: QDWDUP76U59EO0I.\nShelter: 08/11/2023.\nTake one tablet of Panadol in the morning and one of Tylenol before bed for 4 days.",
+        "entities": [
+            {
+                "PII": "QDWDUP76U59EO0I",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 4,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "08/11/2023",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 30,
+                    "end": 40
+                }
+            },
+            {
+                "drug_name": "Panadol",
+                "active substance": [
+                    "paracetamol",
+                    "acetaminophen",
+                    "ACETAMINOPHEN"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Tylenol",
+                "active substance": [
+                    "paracetamol",
+                    "acetaminophen",
+                    "ACETAMINOPHEN"
+                ],
+                "span_text": {
+                    "start": 58,
+                    "end": 65
+                }
+            }
+        ]
+    },
+    {
+        "id": 64,
+        "text": "Shelter: 23/05/2011.\nTake one tablet of Cartia after breakfast and one of Diltiazem Hydrochloride before dinner for 6 days.",
+        "entities": [
+            {
+                "PII": "23/05/2011",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "drug_name": "Cartia",
+                "active substance": [
+                    "diltiazem",
+                    "Diltizem",
+                    "acetylsalicylic acid"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 26
+                }
+            },
+            {
+                "drug_name": "Diltiazem Hydrochloride",
+                "active substance": [
+                    "diltiazem",
+                    "DILTIAZEM HYDROCHLORIDE",
+                    "diltizem"
+                ],
+                "span_text": {
+                    "start": 60,
+                    "end": 84
+                }
+            }
+        ]
+    },
+    {
+        "id": 65,
+        "text": "CF: QZMGQO84S52RHCM.\nTake one tablet of Artequin in the morning and one tablet of Azactam at night for 5 days.",
+        "entities": [
+            {
+                "PII": "QZMGQO84S52RHCM",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 4,
+                    "end": 19
+                }
+            },
+            {
+                "drug_name": "Artequin",
+                "active substance": [
+                    "artesunate",
+                    "mefloquine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 28
+                }
+            },
+            {
+                "drug_name": "Azactam",
+                "active substance": [
+                    "aztreonam",
+                    "AZTREONAM"
+                ],
+                "span_text": {
+                    "start": 60,
+                    "end": 67
+                }
+            }
+        ]
+    },
+    {
+        "id": 66,
+        "text": "Doctor: Kendra Walker.\nHospital: Harris-Sullivan Lake Jonathanchester.\nTake one tablet of Codex every morning, one of Panadol after lunch, and one of Ventolin at night for 4 days.",
+        "entities": [
+            {
+                "PII": "Kendra Walker",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 21
+                }
+            },
+            {
+                "PII": "Harris-Sullivan Lake Jonathanchester",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 33,
+                    "end": 69
+                }
+            },
+            {
+                "drug_name": "Codex",
+                "active substance": [
+                    "saccharomyces boulardii"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 25
+                }
+            },
+            {
+                "drug_name": "Panadol",
+                "active substance": [
+                    "paracetamol",
+                    "acetaminophen",
+                    "ACETAMINOPHEN"
+                ],
+                "span_text": {
+                    "start": 51,
+                    "end": 58
+                }
+            },
+            {
+                "drug_name": "Ventolin",
+                "active substance": [
+                    "albuterol",
+                    "salbutamol",
+                    "Salbutamol"
+                ],
+                "span_text": {
+                    "start": 87,
+                    "end": 95
+                }
+            }
+        ]
+    },
+    {
+        "id": 67,
+        "text": "Hospital: Rodriguez Group North Brian.\nShelter: 10/02/2012.\nTake one tablet of Glucobay before lunch and one of Siofor at night for 5 days.",
+        "entities": [
+            {
+                "PII": "Rodriguez Group North Brian",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 37
+                }
+            },
+            {
+                "PII": "10/02/2012",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 48,
+                    "end": 58
+                }
+            },
+            {
+                "drug_name": "Glucobay",
+                "active substance": [
+                    "acarbose",
+                    "Acarbose"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 28
+                }
+            },
+            {
+                "drug_name": "Siofor",
+                "active substance": [
+                    "metformin"
+                ],
+                "span_text": {
+                    "start": 56,
+                    "end": 62
+                }
+            }
+        ]
+    },
+    {
+        "id": 68,
+        "text": "CF: TPYELS78H037M9J.\nTake one tablet of Avatec after lunch and one tablet of Bovatec at night for 4 days.",
+        "entities": [
+            {
+                "PII": "TPYELS78H037M9J",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 4,
+                    "end": 19
+                }
+            },
+            {
+                "drug_name": "Avatec",
+                "active substance": [
+                    "lasalocid"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 26
+                }
+            },
+            {
+                "drug_name": "Bovatec",
+                "active substance": [
+                    "lasalocid"
+                ],
+                "span_text": {
+                    "start": 61,
+                    "end": 68
+                }
+            }
+        ]
+    },
+    {
+        "id": 69,
+        "text": "Shelter: 12/12/2003.\nTake one tablet of Capzasin in the morning and one tablet of Zostrix in the evening for 5 days.",
+        "entities": [
+            {
+                "PII": "12/12/2003",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "drug_name": "Capzasin",
+                "active substance": [
+                    "capsaicin"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 28
+                }
+            },
+            {
+                "drug_name": "Zostrix",
+                "active substance": [
+                    "capsaicin"
+                ],
+                "span_text": {
+                    "start": 61,
+                    "end": 69
+                }
+            }
+        ]
+    },
+    {
+        "id": 70,
+        "text": "CF: ZKQRKC99J995BO2.\nPatient: Susan Davila.\nHospital: Johnson Ltd New Alexandra.\nTake one tablet of Cartia in the morning, one tablet of Tildiem at noon.",
+        "entities": [
+            {
+                "PII": "ZKQRKC99J995BO2",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 4,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "Susan Davila",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 30,
+                    "end": 42
+                }
+            },
+            {
+                "PII": "Johnson Ltd New Alexandra",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 54,
+                    "end": 79
+                }
+            },
+            {
+                "drug_name": "Cartia",
+                "active substance": [
+                    "diltiazem",
+                    "Diltizem",
+                    "acetylsalicylic acid"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 26
+                }
+            },
+            {
+                "drug_name": "Tildiem",
+                "active substance": [
+                    "diltiazem",
+                    "Diltizem"
+                ],
+                "span_text": {
+                    "start": 61,
+                    "end": 68
+                }
+            }
+        ]
+    },
+    {
+        "id": 71,
+        "text": "Hospital: Henderson Ltd East Nicholas.\nCF: YSDGCL46O78LH0H.\nShelter: 24/01/2018.\nTake one tablet of Posanol after lunch and one tablet of Posatral before bed for 6 days.",
+        "entities": [
+            {
+                "PII": "Henderson Ltd East Nicholas",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 37
+                }
+            },
+            {
+                "PII": "YSDGCL46O78LH0H",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 43,
+                    "end": 58
+                }
+            },
+            {
+                "PII": "24/01/2018",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 69,
+                    "end": 79
+                }
+            },
+            {
+                "drug_name": "Posanol",
+                "active substance": [
+                    "posaconazole"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Posatral",
+                "active substance": [
+                    "posaconazole"
+                ],
+                "span_text": {
+                    "start": 62,
+                    "end": 70
+                }
+            }
+        ]
+    },
+    {
+        "id": 72,
+        "text": "Hospital: Davis, Wallace and Stevens Martinezstad.\nShelter: 31/07/2015.\nPatient: Lisa Young.\nTake one tablet of Renedil in the morning*",
+        "entities": [
+            {
+                "PII": "Davis, Wallace and Stevens Martinezstad",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 49
+                }
+            },
+            {
+                "PII": "31/07/2015",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 60,
+                    "end": 70
+                }
+            },
+            {
+                "PII": "Lisa Young",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 81,
+                    "end": 91
+                }
+            },
+            {
+                "drug_name": "Renedil",
+                "active substance": [
+                    "felodipine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            }
+        ]
+    },
+    {
+        "id": 73,
+        "text": "Hospital: Wright, Stanton and Cobb Ballardport.\nTake one tablet of Artequin at breakfast and one tablet of Azactam at night for 5 days.",
+        "entities": [
+            {
+                "PII": "Wright, Stanton and Cobb Ballardport",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 46
+                }
+            },
+            {
+                "drug_name": "Artequin",
+                "active substance": [
+                    "artesunate",
+                    "mefloquine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 28
+                }
+            },
+            {
+                "drug_name": "Azactam",
+                "active substance": [
+                    "aztreonam",
+                    "AZTREONAM"
+                ],
+                "span_text": {
+                    "start": 67,
+                    "end": 74
+                }
+            }
+        ]
+    },
+    {
+        "id": 74,
+        "text": "Doctor: Donald Robinson.\nTake one tablet of Trikozol in the morning and one tablet of Flagyl at night for 7 days.",
+        "entities": [
+            {
+                "PII": "Donald Robinson",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 23
+                }
+            },
+            {
+                "drug_name": "Trikozol",
+                "active substance": [
+                    "metronidazole"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 28
+                }
+            },
+            {
+                "drug_name": "Flagyl",
+                "active substance": [
+                    "metronidazole",
+                    "Metronazine"
+                ],
+                "span_text": {
+                    "start": 60,
+                    "end": 66
+                }
+            }
+        ]
+    },
+    {
+        "id": 75,
+        "text": "Hospital: Foster, Grant and Braun Jacobshaven.\nTake one tablet of Artefan before breakfast, one of Lumether Forte DT at lunch, and one of Riamet after dinner for 5 days.",
+        "entities": [
+            {
+                "PII": "Foster, Grant and Braun Jacobshaven",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 45
+                }
+            },
+            {
+                "drug_name": "Artefan",
+                "active substance": [
+                    "artemether",
+                    "lumefantrine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Lumether Forte DT",
+                "active substance": [
+                    "artemether",
+                    "lumefantrine"
+                ],
+                "span_text": {
+                    "start": 59,
+                    "end": 67
+                }
+            },
+            {
+                "drug_name": "Riamet",
+                "active substance": [
+                    "artemether",
+                    "lumefantrine"
+                ],
+                "span_text": {
+                    "start": 93,
+                    "end": 99
+                }
+            }
+        ]
+    },
+    {
+        "id": 76,
+        "text": "Hospital: Lawrence Inc Port Allisonberg.\nDoctor: Renee Hall.\nShelter: 19/04/2007.\nTake one tablet of Antiminth in the morning and one tablet of Helmintox in the evening for 3 days.",
+        "entities": [
+            {
+                "PII": "Lawrence Inc Port Allisonberg",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 39
+                }
+            },
+            {
+                "PII": "Renee Hall",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 49,
+                    "end": 59
+                }
+            },
+            {
+                "PII": "19/04/2007",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 70,
+                    "end": 80
+                }
+            },
+            {
+                "drug_name": "Antiminth",
+                "active substance": [
+                    "pyrantel"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 29
+                }
+            },
+            {
+                "drug_name": "Helmintox",
+                "active substance": [
+                    "pyrantel"
+                ],
+                "span_text": {
+                    "start": 63,
+                    "end": 72
+                }
+            }
+        ]
+    },
+    {
+        "id": 77,
+        "text": "CF: BMCWMX46Z84GP79.\nPatient: Katrina Smith.\nTake one tablet of Britlofex before sleep and one of Lucemyra after breakfast for 7 days.",
+        "entities": [
+            {
+                "PII": "BMCWMX46Z84GP79",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 4,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "Katrina Smith",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 30,
+                    "end": 43
+                }
+            },
+            {
+                "drug_name": "Britlofex",
+                "active substance": [
+                    "lofexidine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 29
+                }
+            },
+            {
+                "drug_name": "Lucemyra",
+                "active substance": [
+                    "lofexidine",
+                    "LOFEXIDINE HYDROCHLORIDE"
+                ],
+                "span_text": {
+                    "start": 61,
+                    "end": 69
+                }
+            }
+        ]
+    },
+    {
+        "id": 78,
+        "text": "Doctor: Matthew Ward.\nTake one tablet of Yomesan at breakfast, one of Fenasal at lunch, and one of Niclocide at bedtime for 5 days.",
+        "entities": [
+            {
+                "PII": "Matthew Ward",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 20
+                }
+            },
+            {
+                "drug_name": "Yomesan",
+                "active substance": [
+                    "niclosamide"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Fenasal",
+                "active substance": [
+                    "niclosamide"
+                ],
+                "span_text": {
+                    "start": 54,
+                    "end": 61
+                }
+            },
+            {
+                "drug_name": "Niclocide",
+                "active substance": [
+                    "niclosamide",
+                    "NICLOSAMIDE"
+                ],
+                "span_text": {
+                    "start": 90,
+                    "end": 99
+                }
+            }
+        ]
+    },
+    {
+        "id": 79,
+        "text": "Doctor: Christine Donaldson.\nTake one tablet of Berenil in the morning and one of Veriben in the evening for 3 days.",
+        "entities": [
+            {
+                "PII": "Christine Donaldson",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 8,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Berenil",
+                "active substance": [
+                    "diminazene"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Veriben",
+                "active substance": [
+                    "diminazene"
+                ],
+                "span_text": {
+                    "start": 59,
+                    "end": 66
+                }
+            }
+        ]
+    },
+    {
+        "id": 80,
+        "text": "Hospital: Dalton Inc Lake Michelleview.\nShelter: 17/12/2003.\nTake one of Neo-Quin in the evening for 3 days.*",
+        "entities": [
+            {
+                "PII": "Dalton Inc Lake Michelleview",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 38
+                }
+            },
+            {
+                "PII": "17/12/2003",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 49,
+                    "end": 59
+                }
+            },
+            {
+                "drug_name": "Neo-Quin",
+                "active substance": [
+                    "chloroquine"
+                ],
+                "span_text": {
+                    "start": 62,
+                    "end": 70
+                }
+            }
+        ]
+    },
+    {
+        "id": 81,
+        "text": "Shelter: 11/05/2002.\nCF: TQKIGV62K54SMTX.\nDoctor: Jessica Daugherty.\nTake one tablet of Aceon in the morning and one of Coversyl in the evening for 7 days.",
+        "entities": [
+            {
+                "PII": "11/05/2002",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "TQKIGV62K54SMTX",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 25,
+                    "end": 40
+                }
+            },
+            {
+                "PII": "Jessica Daugherty",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 50,
+                    "end": 67
+                }
+            },
+            {
+                "drug_name": "Aceon",
+                "active substance": [
+                    "perindopril",
+                    "PERINDOPRIL ERBUMINE"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 25
+                }
+            },
+            {
+                "drug_name": "Coversyl",
+                "active substance": [
+                    "perindopril",
+                    "Perindopril"
+                ],
+                "span_text": {
+                    "start": 57,
+                    "end": 65
+                }
+            }
+        ]
+    },
+    {
+        "id": 82,
+        "text": "Hospital: Ward-Mckinney New Jonathanbury.\nDoctor: Joshua Bernard.\nCF: OPVKFX49W22ES4N.\nTake one tablet of Finlepsin before breakfast and one of Gluformin before dinner for 10 days.",
+        "entities": [
+            {
+                "PII": "Ward-Mckinney New Jonathanbury",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 40
+                }
+            },
+            {
+                "PII": "Joshua Bernard",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 50,
+                    "end": 64
+                }
+            },
+            {
+                "PII": "OPVKFX49W22ES4N",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 70,
+                    "end": 85
+                }
+            },
+            {
+                "drug_name": "Finlepsin",
+                "active substance": [
+                    "carbamazepine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 29
+                }
+            },
+            {
+                "drug_name": "Gluformin",
+                "active substance": [
+                    "metformin"
+                ],
+                "span_text": {
+                    "start": 64,
+                    "end": 73
+                }
+            }
+        ]
+    },
+    {
+        "id": 83,
+        "text": "Hospital: Delgado, Miller and Moreno Omarland.\nShelter: 17/06/2018.\nDoctor: Kayla Stephens.\nTake one of Sulfanilamide Sodium after lunch, and one of Plasmotrim at night.*",
+        "entities": [
+            {
+                "PII": "Delgado, Miller and Moreno Omarland",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 45
+                }
+            },
+            {
+                "PII": "17/06/2018",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 56,
+                    "end": 66
+                }
+            },
+            {
+                "PII": "Kayla Stephens",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 76,
+                    "end": 90
+                }
+            },
+            {
+                "drug_name": "Sulfanilamide Sodium",
+                "active substance": [
+                    "sulfanilamide"
+                ],
+                "span_text": {
+                    "start": 43,
+                    "end": 64
+                }
+            },
+            {
+                "drug_name": "Plasmotrim",
+                "active substance": [
+                    "artesunate"
+                ],
+                "span_text": {
+                    "start": 91,
+                    "end": 102
+                }
+            }
+        ]
+    },
+    {
+        "id": 84,
+        "text": "Shelter: 23/02/2001.\nPatient: Heidi Williams.\nTake one tablet of Codral after lunch and one tablet of Capzasin before sleep for 4 days.",
+        "entities": [
+            {
+                "PII": "23/02/2001",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "Heidi Williams",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 30,
+                    "end": 44
+                }
+            },
+            {
+                "drug_name": "Codral",
+                "active substance": [
+                    "paracetamol",
+                    "acetaminophen",
+                    "pseudoephedrine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 26
+                }
+            },
+            {
+                "drug_name": "Capzasin",
+                "active substance": [
+                    "capsaicin"
+                ],
+                "span_text": {
+                    "start": 60,
+                    "end": 68
+                }
+            }
+        ]
+    },
+    {
+        "id": 85,
+        "text": "Hospital: Drake LLC East Tinatown.\nTake one tablet of Artefan in the morning and one tablet of Riamet in the evening for 5 days.",
+        "entities": [
+            {
+                "PII": "Drake LLC East Tinatown",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 33
+                }
+            },
+            {
+                "drug_name": "Artefan",
+                "active substance": [
+                    "artemether",
+                    "lumefantrine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Riamet",
+                "active substance": [
+                    "artemether",
+                    "lumefantrine"
+                ],
+                "span_text": {
+                    "start": 60,
+                    "end": 66
+                }
+            }
+        ]
+    },
+    {
+        "id": 86,
+        "text": "Hospital: Harmon and Sons Joseland.\nCF: DJWPGP01Q54YU67.\nTake one tablet of Tegretol before lunch and one tablet of Glucotrol before dinner for 10 days.",
+        "entities": [
+            {
+                "PII": "Harmon and Sons Joseland",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 34
+                }
+            },
+            {
+                "PII": "DJWPGP01Q54YU67",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 40,
+                    "end": 55
+                }
+            },
+            {
+                "drug_name": "Tegretol",
+                "active substance": [
+                    "carbamazepine",
+                    "CARBAMAZEPINE"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 28
+                }
+            },
+            {
+                "drug_name": "Glucotrol",
+                "active substance": [
+                    "glipizide",
+                    "GLIPIZIDE"
+                ],
+                "span_text": {
+                    "start": 62,
+                    "end": 71
+                }
+            }
+        ]
+    },
+    {
+        "id": 87,
+        "text": "CF: LIIXEB46D46UNIN.\nHospital: Byrd, Meyer and Smith Gilbertfort.\nDoctor: Timothy White.\nTake one tablet of Azidin before breakfast and one of Veriben before bed for 5 days.",
+        "entities": [
+            {
+                "PII": "LIIXEB46D46UNIN",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 4,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "Byrd, Meyer and Smith Gilbertfort",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 31,
+                    "end": 64
+                }
+            },
+            {
+                "PII": "Timothy White",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 74,
+                    "end": 87
+                }
+            },
+            {
+                "drug_name": "Azidin",
+                "active substance": [
+                    "diminazene",
+                    "phenazopyridine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 26
+                }
+            },
+            {
+                "drug_name": "Veriben",
+                "active substance": [
+                    "diminazene"
+                ],
+                "span_text": {
+                    "start": 59,
+                    "end": 66
+                }
+            }
+        ]
+    },
+    {
+        "id": 88,
+        "text": "Patient: Christina Ortiz.\nCF: BZPYAR51P19716O.\nHospital: Kennedy-Burns Jenniferborough.\nTake one tablet of Claforan at lunch and one tablet of Prozac before bed for 7 days.",
+        "entities": [
+            {
+                "PII": "Christina Ortiz",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 24
+                }
+            },
+            {
+                "PII": "BZPYAR51P19716O",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 30,
+                    "end": 45
+                }
+            },
+            {
+                "PII": "Kennedy-Burns Jenniferborough",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 57,
+                    "end": 86
+                }
+            },
+            {
+                "drug_name": "Claforan",
+                "active substance": [
+                    "cefotaxime",
+                    "CEFOTAXIME SODIUM"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 28
+                }
+            },
+            {
+                "drug_name": "Prozac",
+                "active substance": [
+                    "fluoxetine",
+                    "Fluoxetine"
+                ],
+                "span_text": {
+                    "start": 61,
+                    "end": 67
+                }
+            }
+        ]
+    },
+    {
+        "id": 89,
+        "text": "Shelter: 25/02/2016.\nCF: NFBGNN17B292BNV.\nTake one tablet of Phenylalanine Mustard in the morning*",
+        "entities": [
+            {
+                "PII": "25/02/2016",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "NFBGNN17B292BNV",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 25,
+                    "end": 40
+                }
+            },
+            {
+                "drug_name": "Phenylalanine Mustard",
+                "active substance": [
+                    "melphalan"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 44
+                }
+            }
+        ]
+    },
+    {
+        "id": 90,
+        "text": "Patient: Marcia Fox.\nTake one tablet of Evomela after breakfast, one of Oxaflex in the afternoon, and one of Tylenol before bed.",
+        "entities": [
+            {
+                "PII": "Marcia Fox",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 9,
+                    "end": 19
+                }
+            },
+            {
+                "drug_name": "Evomela",
+                "active substance": [
+                    "melphalan",
+                    "MELPHALAN HYDROCHLORIDE"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 27
+                }
+            },
+            {
+                "drug_name": "Oxaflex",
+                "active substance": [
+                    "piroxicam"
+                ],
+                "span_text": {
+                    "start": 57,
+                    "end": 64
+                }
+            },
+            {
+                "drug_name": "Tylenol",
+                "active substance": [
+                    "paracetamol",
+                    "acetaminophen",
+                    "ACETAMINOPHEN"
+                ],
+                "span_text": {
+                    "start": 95,
+                    "end": 102
+                }
+            }
+        ]
+    },
+    {
+        "id": 91,
+        "text": "CF: XBJMBJ43H76EDX4.\nPatient: Eduardo Herman.\nShelter: 12/10/2025.\nTake one of Artefan before bed for 6 days.*",
+        "entities": [
+            {
+                "PII": "XBJMBJ43H76EDX4",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 4,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "Eduardo Herman",
+                "label": [
+                    "PER"
+                ],
+                "span_text": {
+                    "start": 30,
+                    "end": 44
+                }
+            },
+            {
+                "PII": "12/10/2025",
+                "label": [
+                    "DATETIME"
+                ],
+                "span_text": {
+                    "start": 55,
+                    "end": 65
+                }
+            },
+            {
+                "drug_name": "Artefan",
+                "active substance": [
+                    "artemether",
+                    "lumefantrine"
+                ],
+                "span_text": {
+                    "start": 61,
+                    "end": 68
+                }
+            }
+        ]
+    },
+    {
+        "id": 92,
+        "text": "Hospital: Chan and Sons Wadechester.\nTake one tablet of Glucobay at lunch and one tablet of Siofor at night for 5 days.",
+        "entities": [
+            {
+                "PII": "Chan and Sons Wadechester",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 10,
+                    "end": 35
+                }
+            },
+            {
+                "drug_name": "Glucobay",
+                "active substance": [
+                    "acarbose",
+                    "Acarbose"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 28
+                }
+            },
+            {
+                "drug_name": "Siofor",
+                "active substance": [
+                    "metformin"
+                ],
+                "span_text": {
+                    "start": 61,
+                    "end": 67
+                }
+            }
+        ]
+    },
+    {
+        "id": 93,
+        "text": "CF: FXIEJV65B486C1F.\nTake one tablet of Cortef in the morning, one of Metrogyl after lunch, and one of Zostrix before sleep.",
+        "entities": [
+            {
+                "PII": "FXIEJV65B486C1F",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 4,
+                    "end": 19
+                }
+            },
+            {
+                "drug_name": "Cortef",
+                "active substance": [
+                    "hydrocortisone",
+                    "HYDROCORTISONE",
+                    "HYDROCORTISONE CYPIONATE"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 26
+                }
+            },
+            {
+                "drug_name": "Metrogyl",
+                "active substance": [
+                    "metronidazole"
+                ],
+                "span_text": {
+                    "start": 56,
+                    "end": 64
+                }
+            },
+            {
+                "drug_name": "Zostrix",
+                "active substance": [
+                    "capsaicin"
+                ],
+                "span_text": {
+                    "start": 90,
+                    "end": 97
+                }
+            }
+        ]
+    },
+    {
+        "id": 94,
+        "text": "CF: JRFCNU47C817G1A.\nHospital: Christensen-Ramirez South Catherine.\nTake one tablet of Artequin at noon and one tablet of Clafotax before bed for 5 days.",
+        "entities": [
+            {
+                "PII": "JRFCNU47C817G1A",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 4,
+                    "end": 19
+                }
+            },
+            {
+                "PII": "Christensen-Ramirez South Catherine",
+                "label": [
+                    "STRUCT",
+                    "LOC"
+                ],
+                "span_text": {
+                    "start": 31,
+                    "end": 66
+                }
+            },
+            {
+                "drug_name": "Artequin",
+                "active substance": [
+                    "artesunate",
+                    "mefloquine"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 28
+                }
+            },
+            {
+                "drug_name": "Clafotax",
+                "active substance": [
+                    "cefotaxime"
+                ],
+                "span_text": {
+                    "start": 60,
+                    "end": 68
+                }
+            }
+        ]
+    },
+    {
+        "id": 95,
+        "text": "CF: KUGMTG41Y79YN82.\nTake one tablet of Metrogel in the morning, one of Rozex at lunch, and one of Satrogyl at night.",
+        "entities": [
+            {
+                "PII": "KUGMTG41Y79YN82",
+                "label": [
+                    "CODE"
+                ],
+                "span_text": {
+                    "start": 4,
+                    "end": 19
+                }
+            },
+            {
+                "drug_name": "Metrogel",
+                "active substance": [
+                    "metronidazole",
+                    "METRONIDAZOLE"
+                ],
+                "span_text": {
+                    "start": 20,
+                    "end": 29
+                }
+            },
+            {
+                "drug_name": "Rozex",
+                "active substance": [
+                    "metronidazole",
+                    "metronamide"
+                ],
+                "span_text": {
+                    "start": 50,
+                    "end": 55
+                }
+            },
+            {
+                "drug_name": "Satrogyl",
+                "active substance": [
+                    "secnidazole"
+                ],
+                "span_text": {
+                    "start": 82,
+                    "end": 90
+                }
+            }
+        ]
+    }
+]
